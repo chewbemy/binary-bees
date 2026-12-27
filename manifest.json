@@ -1,0 +1,10 @@
+{
+	"id": "binary-bees",
+	"name": "Binary Bees",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.0",
+	"description": "Fly 3D bees made of zeros and ones behind your notes, in front of a honeycomb of digits.",
+	"author": "chewbemy",
+	"authorUrl": "https://github.com/chewbemy",
+	"isDesktopOnly": false
+}

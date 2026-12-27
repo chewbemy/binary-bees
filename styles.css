@@ -1,0 +1,8 @@
+/* The bees sit behind the main area; sidebars stay as they are. Dark mode only. */
+.binary-bees-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:none}
+body.theme-dark.binary-bees .workspace-split.mod-root>.binary-bees-canvas{display:block;width:100%;height:100%;min-width:0;max-width:none;flex:none}
+body.theme-dark.binary-bees .workspace-split.mod-root{position:relative;background:#0b0803}
+body.theme-dark.binary-bees .mod-root>.workspace-tabs,body.theme-dark.binary-bees .mod-root>.workspace-split{position:relative;z-index:1}
+body.theme-dark.binary-bees .mod-root :is(.workspace-tabs,.workspace-split,.workspace-tab-container,.workspace-leaf,.workspace-leaf-content,.view-header,.view-content,.markdown-reading-view,.markdown-source-view,.markdown-preview-view,.cm-editor,.cm-scroller){background:transparent!important}
+body.theme-dark.binary-bees .mod-root .workspace-leaf-content[data-type]:not([data-type="graph"],[data-type="empty"],[data-type="canvas"]) .view-content{background:rgb(11 8 3/.3)!important}
+body.theme-dark.binary-bees .mod-root .markdown-rendered{text-shadow:0 0 8px #0b0803,0 0 4px #0b0803,0 0 2px #0b0803}
