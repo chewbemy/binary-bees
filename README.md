@@ -34,6 +34,10 @@ The command **Toggle the bees** turns them on and off. You can give it a hotkey.
 
 No network requests, no tracking, no account. The plugin does not read or change your notes. `main.js` is plain source code, not bundled or minified.
 
+## Support
+
+Binary Bees is free. If you like it, you can [buy me a coffee](https://buymeacoffee.com/soleardentt).
+
 ## License
 
 MIT
